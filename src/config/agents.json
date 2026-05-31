@@ -1,0 +1,44 @@
+[
+  {
+    "id": "agent_002",
+    "name": "UX-Scout",
+    "role": "Frontend Strategist",
+    "status": "success",
+    "level": 5,
+    "description": "No description provided.",
+    "managerId": "agent_04",
+    "targetRepo": "user/my-web-app",
+    "config": {
+      "avatar": "bot_2.png",
+      "color": "#06b6d4"
+    }
+  },
+  {
+    "id": "agent_002_clone_2714",
+    "name": "UX-Scout Clone",
+    "role": "Frontend Strategist",
+    "status": "idle",
+    "level": 5,
+    "description": "No description provided.",
+    "managerId": "agent_04",
+    "targetRepo": "user/my-web-app",
+    "config": {
+      "avatar": "bot_2.png",
+      "color": "#06b6d4"
+    }
+  },
+  {
+    "id": "agent_04",
+    "name": "LEADER_PROJECT",
+    "role": "Manager",
+    "status": "idle",
+    "level": 1,
+    "description": "",
+    "managerId": null,
+    "targetRepo": "user/my-web-app",
+    "config": {
+      "avatar": "bot_new.png",
+      "color": "#06b6d4"
+    }
+  }
+]

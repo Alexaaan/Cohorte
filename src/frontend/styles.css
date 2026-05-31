@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-0: #09090b;
+  --bg-1: #0f1115;
+  --bg-2: #13161b;
+  --surface-1: #1a1f27;
+  --surface-2: #232933;
+  --surface-3: #2d3642;
+  --surface-4: #404b5a;
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.12);
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a8b3;
+  --text-muted: #6f7785;
+  --accent-primary: #8e1f35;
+  --accent-primary-hover: #a61e3b;
+  --accent-primary-active: #c12b4a;
+  --accent-gold: #a67c52;
+  --accent-gold-soft: #c89b68;
+  --success: #3fa36a;
+  --warning: #e0a03a;
+  --error: #d6455d;
+  --info: #5b7fff;
+}
+
+body {
+  @apply font-body antialiased;
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 16% 0%, rgba(142, 31, 53, 0.16), transparent 32%),
+    radial-gradient(circle at 82% 8%, rgba(166, 124, 82, 0.08), transparent 26%),
+    linear-gradient(145deg, var(--bg-0) 0%, var(--bg-1) 48%, #111722 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  scrollbar-color: var(--surface-4) transparent;
+}
+
+::selection {
+  background: rgba(193, 43, 74, 0.36);
+}
+
+@layer components {
+  .command-panel {
+    @apply rounded-xl border;
+    background-color: rgba(26, 31, 39, 0.8);
+    border-color: var(--border-subtle);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);
+  }
+
+  .command-panel-2 {
+    @apply rounded-xl border;
+    background-color: rgba(35, 41, 51, 0.7);
+    border-color: var(--border-subtle);
+  }
+
+  .command-input {
+    @apply rounded-lg border px-3 py-2 text-sm text-zinc-100 outline-none transition;
+    background-color: var(--bg-0);
+    border-color: var(--border-subtle);
+  }
+
+  .command-input:focus {
+    border-color: rgba(193, 43, 74, 0.68);
+    box-shadow: 0 0 0 3px rgba(142, 31, 53, 0.2);
+  }
+
+  .command-button {
+    @apply rounded-lg border px-3 py-2 text-sm font-semibold transition;
+    border-color: var(--border-subtle);
+  }
+
+  .command-button-primary {
+    @apply command-button text-zinc-50;
+    background: linear-gradient(180deg, var(--accent-primary-hover), var(--accent-primary));
+  }
+
+  .command-button-primary:hover {
+    background: linear-gradient(180deg, var(--accent-primary-active), var(--accent-primary-hover));
+  }
+
+  .command-button-secondary {
+    @apply command-button text-zinc-200;
+    background-color: var(--surface-2);
+  }
+
+  .command-button-secondary:hover {
+    background-color: var(--surface-3);
+  }
+}
